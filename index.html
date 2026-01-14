@@ -11,16 +11,18 @@
 
   <style>
     :root { --or:#D2AA2C; --brun:#74614C; --noir:#000000; }
-    body { margin:0; font-family:'Roboto',Arial,sans-serif; color:var(--noir); }
-    header { background:var(--noir); color:#fff; text-align:center; padding:2rem 1rem; }
+    body { margin:0; font-family:'Roboto',Arial,sans-serif; color:var(--noir); background:#fff; }
+    header { background:#ffffff; color:var(--noir); text-align:center; padding:2.5rem 1rem; border-bottom:4px solid var(--or); }
     header img { max-width:180px; margin-bottom:1rem; }
-    h1 { color:var(--or); margin:0.5rem 0; }
+    h1 { color:var(--brun); margin:0.5rem 0; }
+    header p { margin:0.3rem 0; font-weight:300; }
     main { max-width:1100px; margin:auto; padding:2rem 1rem; }
     .infos { display:grid; gap:1rem; }
     .programme { background:#f8f8f8; border-left:4px solid var(--or); padding:1.5rem; margin:2rem 0; }
     iframe { width:100%; height:350px; border:0; }
     footer { background:var(--noir); color:#fff; text-align:center; padding:1.5rem; }
-    @media(min-width:768px){ .infos{ grid-template-columns:repeat(3,1fr);} }
+    footer span { color:var(--or); }
+    @media(min-width:768px){ .infos{ grid-template-columns:repeat(3,1fr);} .infos-pratiques{ grid-column:1 / -1; } }
   </style>
 </head>
 <body>
@@ -28,12 +30,14 @@
   <img src="Logo_GBP.jpg" alt="Logo GRESHAM Banque Privée">
   <h1>Formation initiale F1 GRESHAM Banque Privée</h1>
   <p>Parcours d’intégration – Fondamentaux patrimoniaux et développement commercial</p>
+  
 </header>
 <main>
   <section class="infos">
     <div><h2>Dates</h2><p>Semaine 1 : 2–6 février</p><p>Semaine 2 : 16–20 février</p></div>
     <div><h2>Lieu</h2><p>20 rue de la Baume</p><p>75008 Paris</p></div>
-    <div><h2>Format</h2><p>Présentiel</p><p>Formation initiale</p></div>
+    <div><h2>Format</h2><p>Présentiel</p></div>
+    <div class="infos-pratiques"><h2>Informations pratiques</h2><ul><li>La formation se termine chaque vendredi à 12h30.</li><li>En cas de retard, merci de prévenir le Responsable Formation.</li><li>La réservation des transports est à réaliser au niveau de chaque agence.</li><li>Pour les nuits d’hôtel, merci de contacter par e-mail <a href="mailto:gaelle.hartout@apicil.com">Gaëlle HARTOUT</a>.</li><li>Si cela est plus pratique, il est possible de prévoir une nuit d’hôtel à Paris le dimanche soir.</li></ul></div>
   </section>
   <section class="programme">
     <h2>Programme pédagogique</h2>
@@ -46,7 +50,7 @@
   </section>
 </main>
 <footer>
-  Contact Responsable Formation : Matthieu MARION – 07 85 10 79 73
+  Responsable Formation : <span>Matthieu MARION</span> – 07 85 10 79 73<br>Assistante de Direction commerciale : <span>Gaëlle HARTOUT</span> – 07 63 74 19 17
 </footer>
 </body>
 </html>
